@@ -1,5 +1,6 @@
 {
   "redirects": [
+    { "source": "/artigos", "destination": "/artigos/", "permanent": false },
     { "source": "/sobre", "destination": "/#sobre", "permanent": false },
     { "source": "/edicoes", "destination": "/#experience", "permanent": false },
     { "source": "/hall-de-estrelas", "destination": "/#hall", "permanent": false },

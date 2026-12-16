@@ -84,6 +84,7 @@ section{padding-block:clamp(64px,10cqw,128px)}
 .btn.tl{background:var(--teal);color:var(--ink)}
 .btn.tl:hover{transform:translateY(-2px);background:#18CAD8}
 .btn.wh{background:#fff;color:var(--ink)}
+.artcs{display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-start}.artc{padding:11px 18px;border:1px solid var(--line);border-radius:999px;background:#fff;font-size:.95rem;color:var(--ink);transition:background .25s,border-color .25s,transform .35s var(--ease)}.artc:hover{border-color:var(--teal);background:#F2FBFC;transform:translateY(-2px)}@media(max-width:860px){.artcs{justify-content:center}}
 
 /* nav */
 .nav{position:sticky;top:0;z-index:40;height:76px;display:flex;align-items:center;transition:background .35s,box-shadow .35s,height .35s}
@@ -1205,6 +1206,18 @@ footer .loc.inst a{text-decoration:underline}
     <div class="car rv" id="car" aria-roledescription="carrossel" aria-label="Depoimentos">
       <div class="cview"><div class="ctrack" id="ctrack"></div></div>
       <div class="cnav"><button id="cprev" aria-label="Depoimento anterior">←</button><div class="dots" id="cdots"></div><button id="cnext" aria-label="Próximo depoimento">→</button></div>
+    </div>
+  </div></section>
+
+  <section class="artsec" style="background:linear-gradient(180deg,#F2FBFC,#DDF6F9)"><div class="wrap">
+    <div class="two" style="align-items:center">
+      <div>
+        <span class="kick rv">Acervo científico</span>
+        <h2 class="display rv" style="margin:12px 0 18px">Artigos sobre escoliose, organizados por tema.</h2>
+        <p class="lead rv" style="--d:.08s">Uma seleção de estudos sobre colete, exercícios, avaliação, função pulmonar e cirurgia, reunida por categoria e com busca por título.</p>
+        <div class="rv" style="--d:.14s;margin-top:26px"><a class="btn tl" href="/artigos/" data-track="home_artigos_cta">Ver todos os artigos →</a></div>
+      </div>
+      <div class="artcs"><a class="artc rv" style="--d:0.00s" href="/artigos/" data-track="home_artigos_cat">Colete e órteses</a><a class="artc rv" style="--d:0.04s" href="/artigos/" data-track="home_artigos_cat">Exercícios específicos (PSSE) e reabilitação</a><a class="artc rv" style="--d:0.08s" href="/artigos/" data-track="home_artigos_cat">História natural e progressão</a><a class="artc rv" style="--d:0.12s" href="/artigos/" data-track="home_artigos_cat">Avaliação, diagnóstico e medidas</a><a class="artc rv" style="--d:0.16s" href="/artigos/" data-track="home_artigos_cat">Função pulmonar e cardiorrespiratória</a><a class="artc rv" style="--d:0.20s" href="/artigos/" data-track="home_artigos_cat">Epidemiologia e rastreamento</a><a class="artc rv" style="--d:0.24s" href="/artigos/" data-track="home_artigos_cat">Cirurgia e escoliose do adulto</a><a class="artc rv" style="--d:0.28s" href="/artigos/" data-track="home_artigos_cat">Consensos e congressos</a><a class="artc rv" style="--d:0.32s" href="/artigos/" data-track="home_artigos_cat">Metodologia e leitura crítica</a></div>
     </div>
   </div></section>
 

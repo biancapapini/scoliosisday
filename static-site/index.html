@@ -1664,5 +1664,24 @@ f.addEventListener('submit',async e=>{
 go();boot();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(pill);
 })();
 </script>
+<!-- Oculta patrocinadores: pagina, menu/rodape e faixa da home -->
+<style>
+#p-patrocinadores{display:none!important}
+.pts{display:none!important}
+</style>
+<script>
+(function(){
+var re=/patrocinadores/i;
+function hide(){
+document.querySelectorAll('a,button,[data-go],[data-p],[data-page]').forEach(function(e){
+var h=(e.getAttribute('href')||'')+' '+(e.getAttribute('data-go')||'')+' '+(e.getAttribute('data-p')||'')+' '+(e.getAttribute('data-page')||'');
+var t=(e.textContent||'').trim();
+if(re.test(h)||/^Patrocinadores$/i.test(t)||/^Relacionamento institucional$/i.test(t)){var li=e.closest('li');(li||e).style.display='none'}
+})}
+function go(){if(/^#\/?patrocinadores/i.test(location.hash)){history.replaceState(null,'',location.pathname+location.search);location.reload()}}
+document.addEventListener('DOMContentLoaded',function(){hide();go()});
+window.addEventListener('hashchange',go);
+})();
+</script>
 </body>
 </html>
